@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile, accounts list, custom categories, custom icons, and general settings.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "createdAt": { "type": "integer" },
+        "accounts": { "type": "array" },
+        "accountGroups": { "type": "array" },
+        "categories": { "type": "object" },
+        "categoryIcons": { "type": "object" },
+        "customIcons": { "type": "array" },
+        "settings": { "type": "object" }
+      },
+      "required": ["uid", "email"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "A financial transaction representing income, expense, or transfer.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "type": "string", "enum": ["income", "expense", "transfer"] },
+        "amount": { "type": "number" },
+        "date": { "type": "string" },
+        "note": { "type": "string" },
+        "ref": { "type": "string" },
+        "category": { "type": "string" },
+        "nature": { "type": "string" },
+        "accountId": { "type": "string" },
+        "fromAccountId": { "type": "string" },
+        "toAccountId": { "type": "string" },
+        "photo": { "type": "string" },
+        "favorite": { "type": "boolean" },
+        "createdAt": { "type": "integer" }
+      },
+      "required": ["id", "kind", "amount", "date", "createdAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "Stores user settings, accounts, categories, and custom icons."
+    },
+    "users/{userId}/transactions/{transactionId}": {
+      "schema": "Transaction",
+      "description": "Stores transaction records for the user."
+    }
+  }
+}

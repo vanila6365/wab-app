@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Mali', 'Sarabun', sans-serif;
+    background-color: var(--cream, #FEFBF3);
+    color: var(--ink, #4A3525);
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.25s ease-in-out;
+  }
+  
+  h1, h2, h3, .display-font {
+    font-family: 'Itim', 'Mitr', cursive, sans-serif;
+  }
+}
+
+.font-itim {
+  font-family: 'Itim', cursive, sans-serif;
+}
+
+.font-mali {
+  font-family: 'Mali', cursive, sans-serif;
+}
+
+:root {
+  --cream: #FEFBF3;
+  --card: #FFFFFF;
+  --ink: #4A3525;
+  --muted: #9C8E80;
+  --line: #F3EBDD;
+
+  /* Pastel Theme: Yellow, Pink, Mint, Blue, Lavender */
+  --pastel-yellow: #FED766;
+  --pastel-yellow-dark: #EBB305;
+  --pastel-yellow-light: #FFF9DB;
+  --pastel-yellow-bg: #FEF7CD;
+
+  --pastel-pink: #FF99AF;
+  --pastel-pink-dark: #F06585;
+  --pastel-pink-light: #FFE4EC;
+  --pastel-pink-bg: #FFF0F4;
+
+  --pastel-green: #6EE7B7;
+  --pastel-green-dark: #10B981;
+  --pastel-green-light: #D1FAE5;
+  --pastel-green-bg: #ECFDF5;
+
+  --pastel-blue: #7DD3FC;
+  --pastel-blue-dark: #0EA5E9;
+  --pastel-blue-light: #E0F2FE;
+  --pastel-blue-bg: #F0F9FF;
+
+  --pastel-purple: #C4B5FD;
+  --pastel-purple-dark: #8B5CF6;
+  --pastel-purple-light: #EDE9FE;
+  --pastel-purple-bg: #F5F3FF;
+
+  --pastel-peach: #FDBA74;
+  --pastel-peach-light: #FFEDD5;
+
+  /* Compatibility bindings */
+  --sage: #6EE7B7;
+  --sage-dark: #10B981;
+  --sage-bg: #ECFDF5;
+  --blush: #FF99AF;
+  --blush-dark: #F06585;
+  --blush-bg: #FFF0F4;
+  --lavender: #C4B5FD;
+  --lavender-dark: #8B5CF6;
+  --lavender-bg: #F5F3FF;
+  --gold: #FED766;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(254, 215, 102, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(254, 215, 102, 0.7);
+}
+

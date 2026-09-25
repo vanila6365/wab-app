@@ -1,0 +1,6 @@
+{
+  "name": "บันทึกรายรับรายจ่าย 🌸",
+  "description": "โมบายล์เว็บแอปสำหรับบันทึกรายรับรายจ่าย พร้อมระบบสแกนสลิปด้วย AI และจัดการงบประมาณแบบเรียลไทม์",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
